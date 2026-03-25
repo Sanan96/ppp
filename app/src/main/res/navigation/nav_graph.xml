@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@+id/homeFragment"
+    android:id="@+id/nav_graph">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.movietracker.fragments.HomeFragment"
+       >
+
+        <action
+            android:id="@+id/action_to_detailsFragment"
+            app:destination="@id/movieDetailsFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/movieDetailsFragment"
+        android:name="com.example.movietracker.fragments.MovieDetailsFragment"
+        >
+
+        <argument
+            android:name="task_id"
+            app:argType="integer"
+            />
+
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/favouritesFragment"
+        android:name="com.example.movietracker.fragments.FavouritesFragment"
+        >
+
+    </fragment>
+
+
+</navigation>

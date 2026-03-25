@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <!-- drawable/rectangle_1.xml -->
+    <vector
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:aapt="http://schemas.android.com/aapt"
+        android:width="327dp"
+        android:height="42dp"
+        android:viewportWidth="327"
+        android:viewportHeight="42"
+
+        >
+        <group>
+            <clip-path
+                android:pathData="M16 0H311C319.837 0 327 7.16344 327 16V26C327 34.8366 319.837 42 311 42H16C7.16344 42 0 34.8366 0 26V16C0 7.16344 7.16344 0 16 0Z"
+                />
+            <path
+                android:pathData="M0 0V42H327V0"
+                android:fillColor="#363B42"
+                />
+        </group>
+    </vector>
