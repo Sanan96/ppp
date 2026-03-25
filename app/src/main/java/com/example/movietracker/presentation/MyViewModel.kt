@@ -76,5 +76,11 @@ class MyViewModel @Inject constructor(
             _details.postValue(resui)
         }
     }
+
+    fun getMoviewDetoails(id: Int) {
+        viewModelScope.launch {
+            val resui = movieDetailUseCase.invoke(id)
+            _details.postValue(resui)
+        }
+    }
 }
-//jdjdjfff
